@@ -1,0 +1,8 @@
+{
+  "name": "Remix PrepDesk — Quiz \u0026 Test Preparation",
+  "description": "Manage topic-wise and subtopic-wise questions with images and rich solutions, run timed tests, review explanations, and analyze performance over time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
